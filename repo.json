@@ -1,0 +1,141 @@
+{
+  "repo": "Razer-Blade-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Razer Blade",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Razer Blade (17 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "razer",
+    "blade"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Razer/Blade 14/Blade 14 (2014) RZ09-0116",
+      "slug": "razer-blade-14-2014-rz09-0116-efi",
+      "title_en": "Razer Blade 14 2014 RZ09-0116",
+      "folder": "Razer-Blade-14-2014-RZ09-0116",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Razer/Blade 14/Blade 14 (2016) RZ09-0165",
+      "slug": "razer-blade-14-2016-rz09-0165-efi",
+      "title_en": "Razer Blade 14 2016 RZ09-0165",
+      "folder": "Razer-Blade-14-2016-RZ09-0165",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Razer/Blade 14/Blade 14 (2017) RZ09-0195",
+      "slug": "razer-blade-14-2017-rz09-0195-efi",
+      "title_en": "Razer Blade 14 2017 RZ09-0195",
+      "folder": "Razer-Blade-14-2017-RZ09-0195",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Razer/Blade 15 Advanced/Blade 15 Advanced (2018) RZ09-0238x",
+      "slug": "razer-blade-15-advanced-2018-rz09-0238x-efi",
+      "title_en": "Razer Blade 15 Advanced 2018 RZ09-0238x",
+      "folder": "Razer-Blade-15-Advanced-2018-RZ09-0238x",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Razer/Blade 15 Advanced/Blade 15 Advanced (2019) RZ09-0301x",
+      "slug": "razer-blade-15-advanced-2019-rz09-0301x-efi",
+      "title_en": "Razer Blade 15 Advanced 2019 RZ09-0301x",
+      "folder": "Razer-Blade-15-Advanced-2019-RZ09-0301x",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Razer/Blade 15 Advanced/Blade 15 Advanced (Early 2020) RZ09-0330",
+      "slug": "razer-blade-15-advanced-early-2020-rz09-0330-efi",
+      "title_en": "Razer Blade 15 Advanced Early 2020 RZ09-0330",
+      "folder": "Razer-Blade-15-Advanced-Early-2020-RZ09-0330",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Razer/Blade 15 Advanced/Blade 15 Advanced (Early 2021) RZ09-0367_0368",
+      "slug": "razer-blade-15-advanced-early-2021-rz09-0367-0368-efi",
+      "title_en": "Razer Blade 15 Advanced Early 2021 RZ09-0367 0368",
+      "folder": "Razer-Blade-15-Advanced-Early-2021-RZ09-0367-0368",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Razer/Blade 15 Base/Blade 15 Base (2018) RZ09-0270",
+      "slug": "razer-blade-15-base-2018-rz09-0270-efi",
+      "title_en": "Razer Blade 15 Base 2018 RZ09-0270",
+      "folder": "Razer-Blade-15-Base-2018-RZ09-0270",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Razer/Blade 15 Base/Blade 15 Base (Early 2020) RZ09-0328",
+      "slug": "razer-blade-15-base-early-2020-rz09-0328-efi",
+      "title_en": "Razer Blade 15 Base Early 2020 RZ09-0328",
+      "folder": "Razer-Blade-15-Base-Early-2020-RZ09-0328",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Razer/Blade 15 Base/Blade 15 Base (Early 2021) RZ09-0369",
+      "slug": "razer-blade-15-base-early-2021-rz09-0369-efi",
+      "title_en": "Razer Blade 15 Base Early 2021 RZ09-0369",
+      "folder": "Razer-Blade-15-Base-Early-2021-RZ09-0369",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Razer/Blade 15 Base/Blade 15 Base (Mid 2019) RZ09-0300",
+      "slug": "razer-blade-15-base-mid-2019-rz09-0300-efi",
+      "title_en": "Razer Blade 15 Base Mid 2019 RZ09-0300",
+      "folder": "Razer-Blade-15-Base-Mid-2019-RZ09-0300",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Razer/Blade Pro 17/Blade Pro 17 (2019) RZ09-0287",
+      "slug": "razer-blade-pro-17-2019-rz09-0287-efi",
+      "title_en": "Razer Blade Pro 17 2019 RZ09-0287",
+      "folder": "Razer-Blade-Pro-17-2019-RZ09-0287",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Razer/Blade Pro 17/Blade Pro 17 (Early 2020) RZ09-0329",
+      "slug": "razer-blade-pro-17-early-2020-rz09-0329-efi",
+      "title_en": "Razer Blade Pro 17 Early 2020 RZ09-0329",
+      "folder": "Razer-Blade-Pro-17-Early-2020-RZ09-0329",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Razer/Blade Stealth/Blade Stealth 12.5 (2016-2017) RZ09-0196",
+      "slug": "razer-blade-stealth-125-2016-2017-rz09-0196-efi",
+      "title_en": "Razer Blade Stealth 12.5 2016-2017 RZ09-0196",
+      "folder": "Razer-Blade-Stealth-12.5-2016-2017-RZ09-0196",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Razer/Blade Stealth/Blade Stealth 13 (2018) RZ09-0239",
+      "slug": "razer-blade-stealth-13-2018-rz09-0239-efi",
+      "title_en": "Razer Blade Stealth 13 2018 RZ09-0239",
+      "folder": "Razer-Blade-Stealth-13-2018-RZ09-0239",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Razer/Blade Stealth/Blade Stealth 13 (2019) RZ09-0281",
+      "slug": "razer-blade-stealth-13-2019-rz09-0281-efi",
+      "title_en": "Razer Blade Stealth 13 2019 RZ09-0281",
+      "folder": "Razer-Blade-Stealth-13-2019-RZ09-0281",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Razer/Blade Stealth/Blade Stealth 13 (Late 2019-2020) RZ09-0310x",
+      "slug": "razer-blade-stealth-13-late-2019-2020-rz09-0310x-efi",
+      "title_en": "Razer Blade Stealth 13 Late 2019-2020 RZ09-0310x",
+      "folder": "Razer-Blade-Stealth-13-Late-2019-2020-RZ09-0310x",
+      "version": "1.0.8"
+    }
+  ]
+}
